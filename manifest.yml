@@ -1,0 +1,18 @@
+# Versión del esquema del manifest (no del contenido). Hoy siempre es 1.
+version: 1
+
+# Nombre legible del registry; Charter lo muestra al validar.
+name: "CoE Charter Registry"
+
+# Obligatorios: entran en TODOS los proyectos, no se pueden deseleccionar.
+# Se referencian por ruta dentro de fragments/, sin la extensión .md
+mandatory_fragments:
+  - "global/seguridad"
+
+# Recomendados: vienen preseleccionados, pero el proyecto puede quitarlos.
+recommended_fragments:
+  - "global/calidad-codigo"
+  - "languages/dotnet/estandares"
+
+# Cualquier otro .md dentro de fragments/ que no figure arriba
+# es OPCIONAL: aparece en la lista y el proyecto decide si lo suma.
