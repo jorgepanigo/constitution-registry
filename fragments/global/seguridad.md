@@ -5,3 +5,4 @@
 - Las entradas del usuario DEBEN validarse antes de llegar a la lógica de negocio.
 - Los logs NO DEBEN contener datos sensibles (passwords, tokens, números de tarjeta).
 - Las dependencias nuevas DEBEN tener una justificación en el plan.
+- Esta linea es para probar el update
